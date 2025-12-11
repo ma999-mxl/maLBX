@@ -1,4 +1,4 @@
-# gene-prediction
+# gene-prediction & Functional-peptide identification
 
 ## Introduction
 
