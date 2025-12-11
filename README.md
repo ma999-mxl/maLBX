@@ -3,7 +3,9 @@
 ## Introduction
 
 This project is based on the 2008 paper ['Gene prediction in metagenomic fragments: A large scale machine learning approach'](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-9-217) by Hoff et at. The goal of the `gene_prediction_pipeline.ipynb` notebook is to train the gene prediction algorithm using a 2-stage approach - linear discriminant and neural network - and provide predictions for sequences in an easy to use way. The linear discriminant model reduces high dimensional features and the neural network predicts if a given sequence is a gene or not. My intentions for starting this project were to gain a deeper understanding of machine learning approaches behind the `Orphelia gene prediction algorithm` and sharpen my ML/programming skills.  
-    
+## Usages
+Gene-prediction module: follow its README, install the dependencies listed in requirements.txt, then run `train.py` for training and `run.py` for inference.  
+Functional-peptide module: follow its README, set up the environment, then use `ACPAMPtrain.py` for training and `precidion.py` for testing.
 ## Contents
 1. Preprocess Genome 
     * extract coding sequences/noncoding sequences
