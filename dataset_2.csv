@@ -1,0 +1,2 @@
+,test_loss,test_accuracy,test_sensitivity,test_specificity,test_runtime,test_samples_per_second,test_steps_per_second
+1,0.8303188681602478,0.7134503126144409,0.6081871390342712,0.8187134265899658,14.1832,24.113,3.032
